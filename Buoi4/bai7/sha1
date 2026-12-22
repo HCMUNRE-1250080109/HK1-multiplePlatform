@@ -1,0 +1,17 @@
+PS D:\_Code\MultiPlatform\Buoi1> keytool -list -v -keystore C:\Users\ADMIN\.android\debug.keystore -alias androiddebugkey -storepass android -keypass android
+Alias name: androiddebugkey
+Creation date: Oct 12, 2026
+Entry type: PrivateKeyEntry
+Certificate chain length: 1
+Certificate[1]:
+Owner: C=US, O=Android, CN=Android Debug
+Issuer: C=US, O=Android, CN=Android Debug
+Serial number: 1
+Valid from: Mon Oct 12 12:47:33 GMT+07:00 2026 until: Wed Oct 04 12:47:33 GMT+07:00 2056
+Certificate fingerprints:
+         SHA1: C6:87:93:B3:C3:20:A6:CF:A7:5E:4D:28:7F:EF:29:07:A9:1D:1B:B0
+         SHA256: 76:F0:D0:79:77:5B:E7:79:60:5C:D8:68:EA:E2:F6:99:A5:D0:CD:0F:E5:BB:6D:CC:30:51:CC:29:B1:25:46:2C
+Signature algorithm name: SHA256withRSA
+Subject Public Key Algorithm: 2048-bit RSA key
+Version: 1
+PS D:\_Code\MultiPlatform\Buoi1> 
